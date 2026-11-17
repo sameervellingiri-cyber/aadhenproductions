@@ -1,36 +1,313 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aadhen Productions</title>
-
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
-
-        body{
-            font-family:Arial, sans-serif;
-            background:#ffffff;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            height:100vh;
-        }
-
-        h1{
-            color:#FF6A00;
-            font-size:60px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aadhen Productions | Video Production, Branding & Digital Marketing</title>
+  <meta name="description" content="Aadhen Productions is a creative production house for ad films, brand videos, branding, web and digital marketing. [EDIT: add your city and real experience].">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-<h1>Aadhen Productions</h1>
+<!-- Offer bar -->
+<div class="offer-bar" id="offerBar">
+  🎬 Launch offer: use code <b>AADHEN20</b> for 20% off your first project <a href="#offer">Claim offer</a>
+  <button aria-label="Close" onclick="document.getElementById('offerBar').remove()">×</button>
+</div>
 
+<!-- Header -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Aadhen<span>.</span>Productions</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">The Studio</a></li>
+        <li class="dropdown">
+          <a href="#services">What We Craft ▾</a>
+          <div class="dropdown-menu">
+            <a href="#services">Video Production</a>
+            <a href="#services">Brand Identity</a>
+            <a href="#services">Web Experiences</a>
+            <a href="#services">Digital Marketing</a>
+            <a href="#services">Creative Design</a>
+            <a href="#services">Print Solutions</a>
+          </div>
+        </li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#offer">Hot Deals</a></li>
+        <li><a class="btn btn-primary nav-cta" href="#contact">Say Hello</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Creative Production House</div>
+      <h1>We turn your brand story into <em>moving, memorable</em> work.</h1>
+      <p>Aadhen Productions creates ad films, brand videos, identities, websites and digital campaigns that make businesses easy to remember and easy to choose.</p>
+      <div class="hero-cta">
+        <a href="#services" class="btn btn-primary">View Our Services</a>
+        <a href="#work" class="btn btn-ghost">Watch Our Work</a>
+      </div>
+      <div class="video-ph">
+        <!-- Replace with: <video src="images/showreel.mp4" autoplay muted loop playsinline></video> -->
+        <div style="text-align:center"><div class="play">▶</div><div style="margin-top:12px">Add your showreel video here</div></div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3>Book a Free Consultation</h3>
+      <p class="sub">Tell us what you need. We reply within 24 hours.</p>
+      <form class="lead-form">
+        <div class="field"><input name="name" placeholder="Your name" required></div>
+        <div class="field"><input type="email" name="email" placeholder="Email" required></div>
+        <div class="field"><input type="tel" name="phone" placeholder="Phone / WhatsApp" required></div>
+        <div class="field">
+          <select name="service" required>
+            <option value="">Select a service</option>
+            <option>Video Production</option><option>Brand Identity</option>
+            <option>Website Development</option><option>Digital Marketing</option>
+            <option>Social Media Management</option><option>Printing</option>
+          </select>
+        </div>
+        <div class="field"><textarea name="msg" placeholder="Tell us about your project"></textarea></div>
+        <button class="btn btn-primary" style="width:100%" type="submit">Submit Now →</button>
+        <div class="form-msg"></div>
+        <p class="form-note">We respect your privacy. <a href="#">Read our policy</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Clients -->
+<div class="clients">
+  <div class="wrap">
+    <p>Brands that trust us</p>
+    <div class="logos">
+      <div class="logo-ph">Client logo</div><div class="logo-ph">Client logo</div>
+      <div class="logo-ph">Client logo</div><div class="logo-ph">Client logo</div>
+      <div class="logo-ph">Client logo</div>
+    </div>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we craft</div>
+    <h2 class="section-title">Branding, film & digital services under one roof</h2>
+    <p class="section-sub">From the first idea to the final frame and the first lead, one team handles it.</p>
+    <div class="services-grid">
+      <div class="service reveal"><div class="ico">🎬</div><h3>Video Production</h3><p>Ad films, brand stories, product videos, reels and corporate films, shot and edited in-house.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">✦</div><h3>Brand Identity & Logo</h3><p>Naming, logo, visual identity and brand guidelines that stay consistent everywhere.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">💻</div><h3>Website Development</h3><p>Fast, responsive, SEO-ready websites designed to turn visitors into enquiries.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">🛠</div><h3>Website Management</h3><p>Updates, security, backups and performance monitoring so your site stays healthy.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">📈</div><h3>Digital Marketing & SEO</h3><p>Google and Meta ads, SEO and lead generation campaigns tracked against real numbers.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">📱</div><h3>Social Media Management</h3><p>Content calendars, posting, engagement and campaigns that grow your community.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">🎨</div><h3>Graphic Design</h3><p>Social creatives, brochures, posters, banners and catalogues with a consistent look.</p><a href="#contact">Read more →</a></div>
+      <div class="service reveal"><div class="ico">🖨</div><h3>Printing & Offline Branding</h3><p>Visiting cards, flex banners, flyers, packaging and signage, delivered print-ready.</p><a href="#contact">Read more →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Ad Films</span><span>Brand Identity</span><span>Packaging</span><span>Web Design</span><span>Digital Marketing</span><span>Social Media</span><span>Video Editing</span><span>Printing</span>
+    <span>Ad Films</span><span>Brand Identity</span><span>Packaging</span><span>Web Design</span><span>Digital Marketing</span><span>Social Media</span><span>Video Editing</span><span>Printing</span>
+  </div>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-img reveal">Add a studio / team photo here<br>(images/studio.jpg)</div>
+    <div class="reveal">
+      <div class="eyebrow">About Aadhen Productions</div>
+      <h2 class="section-title">A production house built around your brand</h2>
+      <p class="section-sub">[EDIT: write your real story here: when you started, who you are, what you stand for.]</p>
+      <ul>
+        <li>Story-first creative strategy before any camera or design tool comes out.</li>
+        <li>In-house team for shooting, editing, design, development and marketing.</li>
+        <li>Clear timelines, clear pricing and regular updates throughout.</li>
+        <li>Work focused on results you can measure: enquiries, reach and sales.</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Get a Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="wrap" style="text-align:center">
+    <div class="eyebrow">Numbers</div>
+    <h2 class="section-title">Our track record</h2>
+    <p class="note">[EDIT: replace with your real numbers before publishing]</p>
+    <div class="stats-grid">
+      <div class="stat"><b data-count="100" data-suffix="+">100+</b><span>Projects delivered</span></div>
+      <div class="stat"><b data-count="50" data-suffix="+">50+</b><span>Happy clients</span></div>
+      <div class="stat"><b data-count="200" data-suffix="+">200+</b><span>Videos produced</span></div>
+      <div class="stat"><b data-count="10" data-suffix="+">10+</b><span>Websites launched</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Work -->
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow">Our creations</div>
+    <h2 class="section-title">Recent branding, film & digital projects</h2>
+    <p class="section-sub">Swap each card with a real thumbnail or video from your portfolio.</p>
+    <div class="work-grid">
+      <a class="work reveal" href="#"><span class="work-ph">Add image</span><div><small>Ad Film</small><h4>Project name</h4></div></a>
+      <a class="work reveal" href="#"><span class="work-ph">Add image</span><div><small>Brand Identity</small><h4>Project name</h4></div></a>
+      <a class="work reveal" href="#"><span class="work-ph">Add image</span><div><small>Website</small><h4>Project name</h4></div></a>
+      <a class="work reveal" href="#"><span class="work-ph">Add image</span><div><small>Product Video</small><h4>Project name</h4></div></a>
+      <a class="work reveal" href="#"><span class="work-ph">Add image</span><div><small>Social Campaign</small><h4>Project name</h4></div></a>
+      <a class="work reveal" href="#"><span class="work-ph">Add image</span><div><small>Packaging</small><h4>Project name</h4></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- Offer -->
+<section id="offer" style="padding-top:0">
+  <div class="wrap">
+    <div class="offer reveal">
+      <div>
+        <div class="eyebrow">Limited time offer</div>
+        <h2>20% OFF</h2>
+        <p>On your first branding, video or digital project. Use code <b>AADHEN20</b>.</p>
+        <a href="#contact" class="btn btn-primary">Claim This Offer</a>
+      </div>
+      <ul>
+        <li>Brand identity & logo design</li>
+        <li>Ad films & video production</li>
+        <li>Website design & development</li>
+        <li>Social media & digital marketing</li>
+        <li>Printing & offline branding</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Client feedback</div>
+    <h2 class="section-title">What clients say about working with us</h2>
+    <div class="t-grid">
+      <div class="t-card reveal"><p>"[Paste a real client testimonial here, with the specific result they got.]"</p><div class="who"><b>Client name</b>Role, Business</div></div>
+      <div class="t-card reveal"><p>"[Paste a real client testimonial here, with the specific result they got.]"</p><div class="who"><b>Client name</b>Role, Business</div></div>
+      <div class="t-card reveal"><p>"[Paste a real client testimonial here, with the specific result they got.]"</p><div class="who"><b>Client name</b>Role, Business</div></div>
+    </div>
+    <span class="note-tag">Only add real reviews and your real Google rating here.</span>
+  </div>
+</section>
+
+<!-- Why us -->
+<section class="why-section">
+  <div class="wrap">
+    <div class="eyebrow">Why Aadhen Productions</div>
+    <h2 class="section-title">Grow your business with expert creative support</h2>
+    <div class="why-grid">
+      <div class="why reveal"><div class="n">01</div><div><h4>Everything in-house</h4><p>Strategy, shoot, edit, design and marketing under one roof means faster delivery and a consistent look.</p></div></div>
+      <div class="why reveal"><div class="n">02</div><div><h4>Tailored to your industry</h4><p>No copy-paste templates. Every brand gets a plan that fits its audience and budget.</p></div></div>
+      <div class="why reveal"><div class="n">03</div><div><h4>Built to perform</h4><p>SEO-friendly sites, optimised video and tracked campaigns that bring real enquiries.</p></div></div>
+      <div class="why reveal"><div class="n">04</div><div><h4>Transparent process</h4><p>Clear scope, timelines and pricing, with updates at every stage so there are no surprises.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Consultation -->
+<section class="consult" id="contact">
+  <div class="wrap consult-grid">
+    <div class="reveal">
+      <div class="eyebrow">Free consultation</div>
+      <h2 class="section-title">Grow your brand with expert guidance</h2>
+      <ul>
+        <li>Response from our team within 24 hours</li>
+        <li>NDA available for confidential projects</li>
+        <li>Talk directly with specialists in film, branding, web and marketing</li>
+      </ul>
+      <div class="founder">
+        <div class="avatar">A</div>
+        <div>
+          <b>[Founder name]</b><br>
+          <span style="color:var(--muted);font-size:.9rem">Founder, Aadhen Productions</span><br>
+          <a href="tel:+910000000000">+91 00000 00000</a>
+        </div>
+      </div>
+      <a href="https://wa.me/910000000000?text=Hello%20I%20am%20interested%20in%20your%20services" class="btn btn-ghost" style="margin-top:20px" target="_blank" rel="noopener">Book a Free Call on WhatsApp</a>
+    </div>
+
+    <div class="form-card reveal">
+      <h3>Tell us about your project</h3>
+      <p class="sub">We'll get back with ideas and a quote.</p>
+      <form class="lead-form">
+        <div class="field"><input name="name" placeholder="Full name" required></div>
+        <div class="field"><input type="email" name="email" placeholder="Email address" required></div>
+        <div class="field"><input type="tel" name="phone" placeholder="WhatsApp number" required></div>
+        <div class="field">
+          <select name="budget">
+            <option value="">Estimated project budget</option>
+            <option>Under ₹15,000</option><option>₹15,000 – ₹30,000</option>
+            <option>₹30,000 – ₹75,000</option><option>₹75,000+</option>
+          </select>
+        </div>
+        <div class="field"><textarea name="msg" placeholder="Project requirements"></textarea></div>
+        <button class="btn btn-primary" style="width:100%" type="submit">Get Free Consultation →</button>
+        <div class="form-msg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo">Aadhen<span>.</span>Productions</a>
+        <p style="margin-top:14px">A creative production house for ad films, branding, web and digital marketing. [EDIT: add cities served.]</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="YouTube">YT</a><a href="#" aria-label="Behance">Bē</a>
+        </div>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul><li><a href="#top">Overview</a></li><li><a href="#about">About us</a></li><li><a href="#work">Recent projects</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul><li><a href="#services">Video production</a></li><li><a href="#services">Branding & logo</a></li><li><a href="#services">Website development</a></li><li><a href="#services">Digital marketing</a></li><li><a href="#services">Printing</a></li></ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>[Office address line 1]<br>[City, PIN]</li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">2026</span> Aadhen Productions. All rights reserved.</span>
+      <span><a href="#">Terms & Conditions</a> · <a href="#">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/910000000000?text=Hello%20I%20am%20interested%20in%20your%20services" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="js/main.js"></script>
 </body>
 </html>
