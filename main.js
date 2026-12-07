@@ -12,11 +12,11 @@ const CLIENTS=[{"name": "Sri Kumaran Super Store", "img": "images/clients/client
  row2.appendChild(t2);mq.after(row2);})();
 // mobile menu
 const burger=document.getElementById('burger');
-if(burger)burger.onclick=()=>document.getElementById('menu').classList.toggle('open');
-// real images replace illustrated fallbacks when files exist
-document.querySelectorAll('.slot[data-img]').forEach(s=>{
-  const i=new Image();i.onload=()=>{s.style.backgroundImage=`url(${s.dataset.img})`;s.classList.add('loaded')};i.src=s.dataset.img;
-});
+if(burger)burger.onclick=()=>{const o=document.getElementById('menu').classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+// real images replace illustrated fallbacks; hero loads at once, others lazy-load near the viewport
+const loadSlot=s=>{const i=new Image();i.onload=()=>{s.style.backgroundImage=`url(${s.dataset.img})`;s.classList.add('loaded')};i.src=s.dataset.img};
+const lio='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){loadSlot(x.target);lio.unobserve(x.target)}}),{rootMargin:'300px'}):null;
+document.querySelectorAll('.slot[data-img]').forEach(s=>{(!lio||s.hasAttribute('data-eager'))?loadSlot(s):lio.observe(s)});
 // scroll reveal
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
@@ -24,8 +24,8 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const pb=document.getElementById('playBtn');
 if(pb)pb.onclick=()=>{
   const reel=document.getElementById('reel'),v=document.createElement('video');
-  v.src='videos/showreel.mp4';v.controls=true;v.autoplay=true;v.playsInline=true;
-  v.onerror=()=>{v.remove();pb.style.display='';alert('Add your showreel at videos/showreel.mp4')};
+  v.src='videos/showreel.mp4';v.preload='metadata';v.controls=true;v.autoplay=true;v.playsInline=true;
+  v.onerror=()=>{v.remove();pb.style.display=''};
   reel.appendChild(v);pb.style.display='none';
 };
 // contact form -> WhatsApp
